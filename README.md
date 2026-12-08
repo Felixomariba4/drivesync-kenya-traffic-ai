@@ -1,2 +1,25 @@
-# drivesync-kenya-traffic-ai
-Open-source traffic perception and road-hazard training pipeline for autonomous navigation on Kenyan roads.
+# DriveSync Kenya 🚗🇰🇪
+
+**An open-source AI training framework for autonomous traffic perception, sensor fusion, and road-hazard detection tailored to Kenyan roads.**
+
+## Why This Project Exists
+Most autonomous driving datasets are trained on clean Western highways. Kenyan roads present unique, real-world challenges—mixed traffic (*matatus*, *boda bodas*, pedestrians), unmarked lanes, speed bumps, potholes, and unpredictable traffic bottlenecks. 
+
+**DriveSync Kenya** is a community-driven initiative to build the open-source data pipelines, annotation standards, and baseline AI models needed to train self-driving and driver-assist systems for African road environments.
+
+## Core Goals
+* **Multimodal Data Ingestion:** Sync camera video, GPS, and smartphone/vehicle IMU telemetry.
+* **Kenyan Traffic & Hazard Perception:** Detect and classify *matatus*, *boda bodas*, pedestrians, potholes, speed bumps, and sudden braking events.
+* **Cooperative V2V / Road Alerts:** Lay the groundwork for early road-hazard warnings and traffic-flow prediction.
+* **Simulation & Safety First:** Train and validate models in simulation and passive alert/logging mode.
+
+## Project Structure
+```text
+drivesync-kenya/
+├── configs/
+│   └── kenya_road_classes.yaml   # Object & road hazard taxonomy
+├── src/
+│   └── pipeline_stub.py          # Starter data/telemetry ingestion template
+├── CONTRIBUTING.md               # How to contribute to this project
+├── requirements.txt              # Python dependencies
+└── LICENSE                       # MIT License
