@@ -13,6 +13,12 @@ Most autonomous driving datasets are trained on clean Western highways. Kenyan r
 * **Cooperative V2V / Road Alerts:** Lay the groundwork for early road-hazard warnings and traffic-flow prediction.
 * **Simulation & Safety First:** Train and validate models in simulation and passive alert/logging mode.
 
+## How You Can Contribute
+This project is open to contributors (ML engineers, Python developers, data annotators, and transport enthusiasts).
+1. Check the **[Issues](https://github.com/<Felixomariba4>/drivesync-kenya/issues)** tab for `good first issue` tasks.
+2. Read **[CONTRIBUTING.md](./CONTRIBUTING.md)** for setup and Pull Request guidelines.
+3. Fork the repository, work on a feature branch, and open a Pull Request.
+
 ## Project Structure
 ```text
 drivesync-kenya/
