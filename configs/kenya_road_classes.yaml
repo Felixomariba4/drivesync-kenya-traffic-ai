@@ -1,0 +1,24 @@
+### File 2: `configs/kenya_road_classes.yaml` (Your Core Domain Schema)
+*(Tip: When naming the file on GitHub, typing `configs/kenya_road_classes.yaml` automatically creates the `configs` folder.)*
+```yaml
+project: DriveSync Kenya
+version: 0.1.0
+classes:
+  vehicles:
+    - car
+    - matatu
+    - bus
+    - truck
+    - boda_boda
+    - bicycle
+  vulnerable_road_users:
+    - pedestrian
+    - roadside_vendor
+    - livestock
+  road_hazards:
+    - pothole
+    - speed_bump
+    - unmarked_lane
+    - stalled_vehicle
+    - construction_zone
+    - flooded_road
